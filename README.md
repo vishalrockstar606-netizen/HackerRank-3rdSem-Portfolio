@@ -32,3 +32,5 @@ This repository contains my solutions to five HackerRank problem-solving challen
 
 ## Reflection
 Through these HackerRank challenges, I improved my understanding of Python programming and algorithmic problem-solving. I learned how to use arrays, lists, loops, and conditional statements to solve different problems. I also understood that choosing an efficient approach can reduce the time required to execute a program. These activities helped me practise writing, testing, debugging, and organizing code. I gained confidence in solving programming problems step by step and learned the importance of writing clean and readable code.
+## Screenshots
+Screenshots of my HackerRank problem statements, Python solutions, and successful submissions are included in this repository.
